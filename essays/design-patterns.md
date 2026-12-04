@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Reflecting on Coding Standards (and trying to find the bright spots)"
+title: "Design Patterns"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-03
 published: true
