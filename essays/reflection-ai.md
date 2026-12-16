@@ -85,3 +85,7 @@ But that's the small finding. The bigger one is the thing I said in the last sec
 
 So my recommendation isn't that the course should restrict AI, and it isn't that it should assign more because we have AI. Both of those are just the course doing what it already did at a different speed. What I'd want is for AI to be part of the assignments themselves rather than a tool we're permitted to use on them. Fewer and bigger projects, assessment aimed at judgment and process instead of the deliverable, and some explicit attention to evaluating output rather than producing it. I don't know exactly what that looks like, but I think the course has to answer that question before students can.
 
+Anyway, here's a fun little comic to sort of end with a parting note on AI and super intelligence:
+![xkcd: AI-Box Experiment](https://imgs.xkcd.com/comics/ai_box_experiment.png)
+
+*Credit: [xkcd 1840, "Estimating Time"](https://xkcd.com/1450/)*
