@@ -124,4 +124,4 @@ Anyway, here's a fun little comic to sort of end with a parting note on AI and s
 
 ![xkcd: AI-Box Experiment](https://imgs.xkcd.com/comics/ai_box_experiment.png)
 
-*Credit: [xkcd 1450, "AI-Box Experiment"](https://xkcd.com/1450/)*
+*Credit: [xkcd 1450, "AI-Box Experiment"](https://xkcd.com/1450/)*  
