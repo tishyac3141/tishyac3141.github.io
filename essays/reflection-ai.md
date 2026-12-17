@@ -127,4 +127,4 @@ Anyway, here's a fun little comic to sort of end with a parting note on AI and s
 *Credit: [xkcd 1450, "AI-Box Experiment"](https://xkcd.com/1450/)*  
 
 ## A note on AI
-I did not use any LLM tools for this essay. That's probably also why it reads quite informally.
+I did not use any LLM tools for this essay. That's probably also why it reads quite informally or it may be repetitive.
