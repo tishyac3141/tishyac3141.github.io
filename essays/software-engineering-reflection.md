@@ -34,3 +34,6 @@ Functional programming has always been a weakness of mine. The few weeks we spen
 ## Ethics
 Ethics did come up more towards the end of the course, and it's still just as relevant today as it was 10, 15, 20 years ago. Where do we draw the line of developing something that we know could be misused? How much responsibility do we, as software engineers, take on, and how much do we put on our user? Even something as innocent as Google Drive can be misused by malicious people. Does that mean Google Drive should never have been created in the first place? These are big questions that are often at the back of my head, especially with the widepsread use of LLMs. We know for a fact that LLMs are being used for all kinds of purposes, from cancer research to military strikes. Do we suppress innovation? Do we put safeguards? How much do we infringe on privacy in exchange for safety? I wish I had clear answers!
 
+## A note on AI
+I did not use any LLM tools for this essay. That's probably also why it reads quite informally.
+
