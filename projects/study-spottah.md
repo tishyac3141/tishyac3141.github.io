@@ -37,27 +37,19 @@ Study Spottah brings study-spot discovery, scheduling, and transit into one sear
 
 I created or was assigned the majority of the project's GitHub issues and closed them across all three milestones. Here are the key issues I worked on:
 
-| Issue | What I did |
-|---|---|
-| #8 | Redesigned the Leaflet marker icons so bus and shuttle stops are visually distinct on the transit map |
-| #9 | Wired the interactive map into the scheduling flow so users click a pin instead of picking from a dropdown |
-| #11 | Overhauled the "create a new spot" submission form UX with appropriate radio buttons, checkboxes, and dropdowns for each amenity type |
-| #15 | Added a map-click coordinate picker to admin review so admins no longer have to type raw latitude and longitude |
-| #16 | Condensed the admin dashboard listing to one line per spot with expandable details and inline action buttons |
-| #19 | Built admin controls for removing comments and managing user profiles |
-| #20 | Integrated Resend for automated session-reminder emails, with a protected cron endpoint |
-| #22 | Corrected the amenity filter logic so selecting multiple filters narrows results (AND) instead of widening them (OR) |
-| #30 | Reorganized the spot detail page so amenity information is grouped by availability status (yes, no, unknown) |
+- structured the study spots database and worked with Mija on the base structure of all the study spot pages 
+- created the home page, including the map and list views with filtering which were integrated with the study spots database
+- refined the user experience on the admin dashboard side, the "create a new spot" submission form, and the study spots themselves (grouping the known amenities/features)
 
-I also handled cross-cutting work: populating the database with real campus study spots (#14), running accessibility audits and applying UI fixes (#13), collecting and incorporating user feedback (#10), adding image display for spots (#17), fixing admin routing bugs (#18), and merging milestone branches into main.
+I also handled cross-cutting work by working with my teammates such as populating the database with real campus study spots (#14), running accessibility audits and applying UI fixes (#13), collecting and incorporating user feedback (#10), adding image display for spots (#17), fixing admin routing bugs (#18), and merging milestone branches into main.
 
 ## Tech stack
-
+We used the following tools:
 Next.js 16, React 19, TypeScript, React-Bootstrap, Leaflet, NextAuth, Prisma ORM, PostgreSQL, Resend (email), TheBus HEA API, Playwright (testing), Vercel (deployment).
 
 ## Outcome
 
-The finished application covers the full study-session lifecycle, from discovering a quiet spot with the right amenities, to scheduling a group session there, to getting an email reminder before it starts. The project was developed across three milestones for ICS 314 at UH Mānoa.
+The finished application covers the full study-session lifecycle, from discovering a quiet spot with the right amenities, to scheduling a group session there. The project was developed across three milestones for ICS 314 at UH Mānoa. I think our web app was pretty successful, and I'd love to use it in the future. 
 
 Hosted app: <a href="https://study-spottah.vercel.app/">Study Spottah</a>
 Source code: <a href="https://github.com/Consonant-Soup/Study-spottah">github.com/Consonant-Soup/Study-spottah</a> · Organization page: <a href="https://consonant-soup.github.io/">consonant-soup.github.io</a>
