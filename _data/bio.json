@@ -6,7 +6,7 @@
     "email": "tishyac@hawaii.edu",
     "phone": "602-662-9935",
     "website": "https://tishyac3141.github.io",
-    "summary": "Dedicated computer science student with research experience applying data science and computer vision to coastal resilience, AI for healthcare, and programmable matter, along with prior experience in software engineering and robotics.",
+    "summary": "Dedicated computer science student with research experience applying data science and computer vision to coastal resilience and programmable matter, along with prior experience in software engineering and robotics. Expected graduation is Spring 2028 with a Master's in Computer Science.",
     "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "tishyac3141", "url": "http://github.com/tishyac3141" },
@@ -38,11 +38,11 @@
       "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
       "area": "Computer Science",
       "studyType": "B.S.",
-      "gpa": "3.78",
+      "gpa": "3.79",
       "startDate": "2023-08-25",
       "endDate": "Present",
       "expectedGraduation": "2028-05-01",
-      "courses": []
+      "courses": ["Data Structures & Algorithms", "Linear Algebra", "Probability and Statistics", "Discrete Math", "Intro to Neuroscience", "Biomimicry", "Intro to Evolution and Medicine"]
     }
   ],
   "work": [
@@ -136,10 +136,14 @@
       "title": "Dean's List Finalist",
       "date": "2022-05-01",
       "awarder": "FIRST Robotics",
-      "summary": ""
+      "summary": "Regional Award given to leaders in STEM."
     }
   ],
   "references": [
+    {
+      "name": "Justin Stopa",
+      "reference": "Assistant Professor, University of Hawaiʻi at Manoa, Department of Ocean Resources & Engineering"
+    },
     {
       "name": "Walter Zesk",
       "reference": "Associate Professor of Design, Johnson & Wales University; Computation/Design PhD, MIT"
@@ -147,10 +151,6 @@
     {
       "name": "Skylar Tibbits",
       "reference": "Co-Director, Self-Assembly Lab & Associate Professor, MIT Department of Architecture"
-    },
-    {
-      "name": "Peter Washington",
-      "reference": "Assistant Professor, UCSF"
     },
     {
       "name": "Andréa Richa",
