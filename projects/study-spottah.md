@@ -16,7 +16,8 @@ labels:
 summary: "A study-spot discovery, transit, and scheduling app for the University of Hawaiʻi at Mānoa. I was the top contributor, building features across the full stack — from interactive map filtering and admin tooling to email notifications and UI accessibility improvements."
 ---
 
-<img class="img-fluid" src="../img/study-spottah/home-preview.png">
+<img class="img-fluid" src="../img/study-spottah-1.png">
+<img class="img-fluid" src="../img/study-spottah-2.png">
 
 Study Spottah is a full-stack web application that helps the University of Hawaiʻi at Mānoa community find comfortable, reliable places to study, plan group sessions, and check campus transit options. I was the **leading contributor** (37 commits — nearly double the next teammate) on a five-person team, working across all three project milestones.
 
